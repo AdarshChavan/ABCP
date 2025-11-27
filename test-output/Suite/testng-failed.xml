@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="ABCP_TestClass.TestClass_Projects">
+        <methods>
+          <include name="ProjectType_Residential"/>
+          <include name="PageObjects"/>
+          <include name="Longitude"/>
+          <include name="Space_Type_1BHK"/>
+          <include name="Select_City"/>
+          <include name="setup"/>
+          <include name="Commercial_Amenities"/>
+          <include name="Locality"/>
+          <include name="Space_Type"/>
+          <include name="ProjectType_Commercial"/>
+          <include name="Select_Contry"/>
+          <include name="Amenities"/>
+          <include name="Space_Type_2BHK"/>
+          <include name="Select_State"/>
+          <include name="Space_Type_3BHK"/>
+          <include name="Latitude"/>
+        </methods>
+      </class> <!-- ABCP_TestClass.TestClass_Projects -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
